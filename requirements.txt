@@ -1,0 +1,5 @@
+nltk>=3.8
+gensim>=4.0
+numpy>=1.21
+transformers>=4.30
+tensorflow>=2.12
